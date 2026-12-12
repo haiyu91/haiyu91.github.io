@@ -1,0 +1,14 @@
+title: My Docs
+description: >-
+  仿照 96Boards documentation 结构搭建的文档站框架，
+  内容替换为占位示例，可自由填充。
+theme: jekyll-theme-cayman
+markdown: kramdown
+# 各平台文档目录（与 96Boards/documentation 一致的组织方式）
+collections_dir: .
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - build-site.sh
+  - check-links.sh
+  - vendor

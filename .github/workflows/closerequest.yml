@@ -1,0 +1,19 @@
+name: CloseStaleAction
+
+on:
+  schedule:
+    - cron: '0 0 * * *'
+
+jobs:
+  close-stale:
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+      pull-requests: write
+    steps:
+      - uses: actions/stale@v9
+        with:
+          days-before-stale: 30
+          days-before-close: 7
+          stale-issue-message: '该 Issue 长期无活动，将被自动关闭。'
+          stale-pr-message: '该 PR 长期无活动，将被自动关闭。'

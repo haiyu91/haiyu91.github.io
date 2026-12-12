@@ -1,0 +1,13 @@
+{
+    "site_dirs": [
+        "staging.example.com",
+        "production.example.com"
+    ],
+    "repos": [
+        {
+            "tag": "MAINREPO",
+            "url": "https://github.com/your-org/my-docs.git",
+            "dir": "/"
+        }
+    ]
+}

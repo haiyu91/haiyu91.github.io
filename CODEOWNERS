@@ -1,0 +1,5 @@
+# 每个目录的文档审核人，替换为你的 GitHub 用户名/团队
+*                       @your-org/docs-team
+/consumer/              @your-org/consumer-team
+/enterprise/            @your-org/enterprise-team
+/iot/                   @your-org/iot-team
