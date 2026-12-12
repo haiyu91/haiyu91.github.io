@@ -1,23 +1,8 @@
 ---
-title: Ethernetcard
+title: Ethernet Card
 permalink: /mezzanine/ethernetcard/
 ---
 
-# Ethernetcard
+# Ethernet Card（PoE）
 
-（占位文档：本板卡/模块的介绍待补充，可参考 [板卡模板](/templates/board-template/) 填写。）
-
-## 基本信息
-
-| 项目 | 说明 |
-|------|------|
-| SoC  | 待补充 |
-| 系统 | 待补充 |
-
-## 快速开始
-
-1. （待补充）
-
-## 已知问题
-
-- （暂无）
+> 注：原 96Boards 文档中本目录基本为空（guides 标题提示这是一块 PoE 以太网扩展板），无实际规格资料。待补充。

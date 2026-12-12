@@ -1,23 +1,8 @@
 ---
-title: Click Mezz
+title: Click Mezzanine
 permalink: /mezzanine/click-mezz/
 ---
 
-# Click Mezz
+# Click Mezzanine
 
-（占位文档：本板卡/模块的介绍待补充，可参考 [板卡模板](/templates/board-template/) 填写。）
-
-## 基本信息
-
-| 项目 | 说明 |
-|------|------|
-| SoC  | 待补充 |
-| 系统 | 待补充 |
-
-## 快速开始
-
-1. （待补充）
-
-## 已知问题
-
-- （暂无）
+> 注：原 96Boards 文档中本目录为空模板（正文全部 "Coming Soon..."），推测与 MikroE Click 模块相关，但无实际规格资料。待补充。

@@ -1,23 +1,8 @@
 ---
-title: Shiratech Nb1
+title: Shiratech NB1
 permalink: /mezzanine/shiratech-nb1/
 ---
 
-# Shiratech Nb1
+# Shiratech LTE CAT-M1/NB1 Mezzanine
 
-（占位文档：本板卡/模块的介绍待补充，可参考 [板卡模板](/templates/board-template/) 填写。）
-
-## 基本信息
-
-| 项目 | 说明 |
-|------|------|
-| SoC  | 待补充 |
-| 系统 | 待补充 |
-
-## 快速开始
-
-1. （待补充）
-
-## 已知问题
-
-- （暂无）
+搭载 Quectel BG96 LTE CAT-M1/NB1 调制解调器的低功耗蜂窝物联网扩展板，内置 GPS 增加定位导航能力，面向工业级低功耗 IoT 应用快速开发与原型验证（资料整理自 96Boards 官方文档，CC BY-SA 4.0）。

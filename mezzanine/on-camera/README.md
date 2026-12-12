@@ -1,23 +1,16 @@
 ---
-title: On Camera
+title: OnCamera
 permalink: /mezzanine/on-camera/
 ---
 
-# On Camera
+# OnCamera
 
-（占位文档：本板卡/模块的介绍待补充，可参考 [板卡模板](/templates/board-template/) 填写。）
+MM-Solution 出品的 OnCamera 相机扩展板，为 DragonBoard 410c + Android 平台提供 13MP 相机接入（资料整理自 96Boards 官方文档，CC BY-SA 4.0）。
 
 ## 基本信息
 
 | 项目 | 说明 |
 |------|------|
-| SoC  | 待补充 |
-| 系统 | 待补充 |
-
-## 快速开始
-
-1. （待补充）
-
-## 已知问题
-
-- （暂无）
+| 传感器 | On-Semi 13MP AR1337 RAW（F13M02A Modul-201 模组，1/3.2"，4208×3120，FOV 74.48°±3°，自动对焦） |
+| 接口 | 4-lane MIPI CSI |
+| 配套主板 | Arrow DragonBoard 410c（Android） |

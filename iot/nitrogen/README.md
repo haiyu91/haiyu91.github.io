@@ -5,19 +5,13 @@ permalink: /iot/nitrogen/
 
 # Nitrogen
 
-（占位文档：本板卡/模块的介绍待补充，可参考 [板卡模板](/templates/board-template/) 填写。）
+Seeed 出品的 BLE 低功耗开发板，出厂预装 Zephyr RTOS（资料整理自 96Boards 官方文档，CC BY-SA 4.0）。
 
 ## 基本信息
 
 | 项目 | 说明 |
 |------|------|
-| SoC  | 待补充 |
-| 系统 | 待补充 |
-
-## 快速开始
-
-1. （待补充）
-
-## 已知问题
-
-- （暂无）
+| MCU | Nordic nRF52832（Cortex-M4 @64MHz） |
+| 存储 | SRAM 64KB；板载 Flash 512KB |
+| 无线 | 内置蓝牙 |
+| 接口 | 1× micro USB、1× 20pin 2.0mm 低速扩展连接器、1.8V I/O、4 模拟引脚 |
