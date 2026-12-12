@@ -1,8 +1,12 @@
 ---
-title: SoM
+title: SOM
 permalink: /som/
 ---
 
-# System on Module
+# SOM
 
-系统级模块与载板（暂无内容，添加新条目时在本文件追加链接即可）。
+本平台下的板卡与文档列表：
+
+- [96Boards Som Carrier Board](96boards-som-carrier-board/)
+- [Tb 96Ai](tb-96ai/)
+- [Tb 96Aiot](tb-96aiot/)

@@ -1,10 +1,21 @@
 ---
-title: IoT
+title: IOT
 permalink: /iot/
 ---
 
-# IoT Edition
+# IOT
 
-面向 OpenHarmony 轻量系统（mini system）的 IoT 板卡：
+本平台下的板卡与文档列表：
 
-- [Hi3861 WLAN SoC](hi3861/)
+- [4IOT](4iot/)
+- [BPI96](bpi96/)
+- [CARBON](carbon/)
+- [GUIDES](guides/)
+- [HI3861](hi3861/)
+- [Ivy5661](ivy5661/)
+- [Nitrogen](nitrogen/)
+- [Orangepi I96](orangepi-i96/)
+- [Shield96](shield96/)
+- [Stinger96](stinger96/)
+- [URANUS](uranus/)
+- [Wistrio](wistrio/)
