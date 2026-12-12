@@ -5,7 +5,7 @@ permalink: /consumer/fcue/
 
 # FCUE
 
-（占位文档：本板卡/模块的介绍待补充，可参考 [板卡模板](/templates/board-template/) 填写。）
+> 说明：原 96Boards 文档仓库中本目录为一份**未填写的文档模板**（板名均为占位符 "Board-X/boardname"，规格表全为空），无真实板卡资料可提取。待你提供 FCUE 的真实规格后填充。
 
 ## 基本信息
 
