@@ -8,8 +8,8 @@ toc: false
 
 **重要链接：**
 
-- [贡献指南](CONTRIBUTING.md)
-- [新增板卡模板](templates/board-template/)
+- [贡献指南](/contributing/)
+- [新增板卡模板](/templates/board-template/)
 
 <div class="table-responsive" markdown="1">
 
@@ -27,7 +27,7 @@ toc: false
 
 ## 更多
 
-- [指南](guides/)
-- [硬件规范](Specifications/)
-- [报告问题](Extras/Report_a_bug.md)
-- [许可信息](LICENSE.md)
+- [指南](/guides/)
+- [硬件规范](/specifications/)
+- [报告问题](/extras/report-a-bug/)
+- [许可信息](/license/)
