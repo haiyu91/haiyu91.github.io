@@ -1,5 +1,8 @@
 ---
 title: AeroCore 2
+parent: "Mezzanine"
+has_children: false
+nav_order: 2
 permalink: /mezzanine/aerocore2/
 ---
 

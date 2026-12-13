@@ -1,5 +1,9 @@
 ---
 title: Rock960C
+grand_parent: "Consumer"
+parent: "Rock960"
+has_children: false
+nav_order: 2
 permalink: /consumer/rock/rock960c/
 ---
 

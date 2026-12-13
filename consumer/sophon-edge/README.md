@@ -1,5 +1,8 @@
 ---
 title: Sophon Edge
+parent: "Consumer"
+has_children: false
+nav_order: 19
 permalink: /consumer/sophon-edge/
 ---
 

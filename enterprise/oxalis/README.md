@@ -1,5 +1,8 @@
 ---
 title: Oxalis
+parent: "Enterprise"
+has_children: false
+nav_order: 5
 permalink: /enterprise/oxalis/
 ---
 

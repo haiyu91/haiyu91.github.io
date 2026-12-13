@@ -1,5 +1,8 @@
 ---
 title: OnCamera
+parent: "Mezzanine"
+has_children: false
+nav_order: 14
 permalink: /mezzanine/on-camera/
 ---
 

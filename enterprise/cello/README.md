@@ -1,5 +1,8 @@
 ---
 title: Cello
+parent: "Enterprise"
+has_children: false
+nav_order: 2
 permalink: /enterprise/cello/
 ---
 

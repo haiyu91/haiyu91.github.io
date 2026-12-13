@@ -1,5 +1,8 @@
 ---
 title: Bubblegum-96
+parent: "Consumer"
+has_children: false
+nav_order: 4
 permalink: /consumer/bubblegum-96/
 ---
 

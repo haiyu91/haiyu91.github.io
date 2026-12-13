@@ -1,5 +1,8 @@
 ---
 title: Addenda
+parent: "Specifications"
+has_children: false
+nav_order: 1
 permalink: /specifications/addenda/
 ---
 

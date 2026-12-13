@@ -1,5 +1,8 @@
 ---
 title: Click Mezzanine
+parent: "Mezzanine"
+has_children: false
+nav_order: 6
 permalink: /mezzanine/click-mezz/
 ---
 

@@ -1,5 +1,8 @@
 ---
 title: Arrow NEXT Bio
+parent: "Mezzanine"
+has_children: false
+nav_order: 4
 permalink: /mezzanine/arrow-nextbio/
 ---
 

@@ -1,5 +1,8 @@
 ---
 title: MIPI Adapter
+parent: "Mezzanine"
+has_children: false
+nav_order: 12
 permalink: /mezzanine/mipiadapter/
 ---
 

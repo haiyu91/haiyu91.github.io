@@ -1,5 +1,8 @@
 ---
 title: STM32 Sensor Mezzanine
+parent: "Mezzanine"
+has_children: false
+nav_order: 22
 permalink: /mezzanine/stm32/
 ---
 

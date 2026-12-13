@@ -1,5 +1,9 @@
 ---
 title: DragonBoard 820c
+grand_parent: "Consumer"
+parent: "DragonBoard"
+has_children: false
+nav_order: 3
 permalink: /consumer/dragonboard/dragonboard820c/
 ---
 

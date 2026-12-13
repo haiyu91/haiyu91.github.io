@@ -1,5 +1,8 @@
 ---
 title: UART Serial Adapter
+parent: "Mezzanine"
+has_children: false
+nav_order: 24
 permalink: /mezzanine/uartserial/
 ---
 

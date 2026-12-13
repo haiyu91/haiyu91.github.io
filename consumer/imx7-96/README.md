@@ -1,5 +1,8 @@
 ---
 title: i.MX7 96 (Meerkat)
+parent: "Consumer"
+has_children: false
+nav_order: 13
 permalink: /consumer/imx7-96/
 ---
 

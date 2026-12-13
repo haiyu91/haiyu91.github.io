@@ -1,5 +1,8 @@
 ---
 title: DragonBoard
+parent: "Consumer"
+nav_order: 7
+has_children: true
 permalink: /consumer/dragonboard/
 ---
 

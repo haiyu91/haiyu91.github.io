@@ -1,5 +1,8 @@
 ---
 title: RS-G2L100
+parent: "Consumer"
+has_children: false
+nav_order: 18
 permalink: /consumer/rs-g2l100/
 ---
 

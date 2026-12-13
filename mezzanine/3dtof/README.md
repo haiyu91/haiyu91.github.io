@@ -1,5 +1,8 @@
 ---
 title: 3D ToF Camera
+parent: "Mezzanine"
+has_children: false
+nav_order: 1
 permalink: /mezzanine/3dtof/
 ---
 

@@ -1,5 +1,8 @@
 ---
 title: AIVA-96
+parent: "Mezzanine"
+has_children: false
+nav_order: 3
 permalink: /mezzanine/aiva-96/
 ---
 

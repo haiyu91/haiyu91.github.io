@@ -1,5 +1,8 @@
 ---
 title: Build Environment
+parent: "Guides"
+has_children: false
+nav_order: 1
 permalink: /guides/build-env/
 ---
 

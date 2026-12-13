@@ -1,5 +1,8 @@
 ---
 title: Neonkey
+parent: "Mezzanine"
+has_children: false
+nav_order: 13
 permalink: /mezzanine/neonkey/
 ---
 

@@ -1,5 +1,8 @@
 ---
 title: Tb 96Ai
+parent: "SOM"
+has_children: false
+nav_order: 2
 permalink: /som/tb-96ai/
 ---
 

@@ -1,5 +1,8 @@
 ---
 title: 96Boards Som Carrier Board
+parent: "SOM"
+has_children: false
+nav_order: 1
 permalink: /som/96boards-som-carrier-board/
 ---
 

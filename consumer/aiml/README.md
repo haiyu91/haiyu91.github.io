@@ -1,5 +1,8 @@
 ---
 title: AIML
+parent: "Consumer"
+has_children: false
+nav_order: 1
 permalink: /consumer/aiml/
 ---
 

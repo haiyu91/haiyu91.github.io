@@ -1,5 +1,8 @@
 ---
 title: Tresor
+parent: "Mezzanine"
+has_children: false
+nav_order: 23
 permalink: /mezzanine/tresor/
 ---
 

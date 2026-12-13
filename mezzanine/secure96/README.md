@@ -1,5 +1,8 @@
 ---
 title: Secure96
+parent: "Mezzanine"
+has_children: false
+nav_order: 15
 permalink: /mezzanine/secure96/
 ---
 

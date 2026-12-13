@@ -1,5 +1,8 @@
 ---
 title: Parrot
+parent: "Consumer"
+has_children: false
+nav_order: 16
 permalink: /consumer/parrot/
 ---
 

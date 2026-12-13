@@ -1,5 +1,8 @@
 ---
 title: FILES
+parent: "Mezzanine"
+has_children: false
+nav_order: 10
 permalink: /mezzanine/files/
 ---
 

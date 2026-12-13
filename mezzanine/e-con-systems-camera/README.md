@@ -1,5 +1,8 @@
 ---
 title: e-con Camera
+parent: "Mezzanine"
+has_children: false
+nav_order: 8
 permalink: /mezzanine/e-con-systems-camera/
 ---
 

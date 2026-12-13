@@ -1,5 +1,8 @@
 ---
 title: XinaBox B901
+parent: "Mezzanine"
+has_children: false
+nav_order: 26
 permalink: /mezzanine/xinabox-b901/
 ---
 

@@ -1,5 +1,8 @@
 ---
 title: Stinger96
+parent: "IOT"
+has_children: false
+nav_order: 10
 permalink: /iot/stinger96/
 ---
 

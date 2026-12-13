@@ -1,5 +1,8 @@
 ---
 title: TB-96AIOT-1126CE
+parent: "Consumer"
+has_children: false
+nav_order: 21
 permalink: /consumer/tb-96aiot-1126ce/
 ---
 

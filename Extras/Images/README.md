@@ -1,5 +1,8 @@
 ---
 title: Images
+parent: "Extras"
+has_children: false
+nav_order: 2
 permalink: /extras/images/
 ---
 

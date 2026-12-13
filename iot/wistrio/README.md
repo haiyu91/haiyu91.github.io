@@ -1,5 +1,8 @@
 ---
 title: WisTrio
+parent: "IOT"
+has_children: false
+nav_order: 12
 permalink: /iot/wistrio/
 ---
 

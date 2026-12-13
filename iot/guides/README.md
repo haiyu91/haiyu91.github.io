@@ -1,5 +1,8 @@
 ---
 title: GUIDES
+parent: "IOT"
+has_children: false
+nav_order: 4
 permalink: /iot/guides/
 ---
 

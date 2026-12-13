@@ -1,5 +1,8 @@
 ---
 title: Chameleon96
+parent: "Consumer"
+has_children: false
+nav_order: 5
 permalink: /consumer/chameleon96/
 ---
 

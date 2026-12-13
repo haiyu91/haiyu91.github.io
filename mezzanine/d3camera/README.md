@@ -1,5 +1,8 @@
 ---
 title: D3 Camera
+parent: "Mezzanine"
+has_children: false
+nav_order: 7
 permalink: /mezzanine/d3camera/
 ---
 

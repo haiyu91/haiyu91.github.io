@@ -1,5 +1,8 @@
 ---
 title: FCUE
+parent: "Consumer"
+has_children: false
+nav_order: 9
 permalink: /consumer/fcue/
 ---
 

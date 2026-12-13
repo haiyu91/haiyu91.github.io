@@ -1,5 +1,8 @@
 ---
 title: Ultra96
+parent: "Consumer"
+has_children: false
+nav_order: 23
 permalink: /consumer/ultra96/
 ---
 

@@ -1,5 +1,8 @@
 ---
 title: Hi3516DV300
+parent: "Consumer"
+has_children: false
+nav_order: 11
 permalink: /consumer/hi3516dv300/
 ---
 

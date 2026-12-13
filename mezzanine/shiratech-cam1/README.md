@@ -1,5 +1,8 @@
 ---
 title: Shiratech Camera 1
+parent: "Mezzanine"
+has_children: false
+nav_order: 18
 permalink: /mezzanine/shiratech-cam1/
 ---
 

@@ -1,5 +1,8 @@
 ---
 title: Akebi96
+parent: "Enterprise"
+has_children: false
+nav_order: 1
 permalink: /enterprise/akebi96/
 ---
 

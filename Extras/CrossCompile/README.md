@@ -1,5 +1,8 @@
 ---
 title: Cross Compile
+parent: "Extras"
+has_children: false
+nav_order: 1
 permalink: /extras/cross-compile/
 ---
 

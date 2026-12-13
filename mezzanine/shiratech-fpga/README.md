@@ -1,5 +1,8 @@
 ---
 title: Shiratech FPGA
+parent: "Mezzanine"
+has_children: false
+nav_order: 19
 permalink: /mezzanine/shiratech-fpga/
 ---
 

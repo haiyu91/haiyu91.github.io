@@ -1,5 +1,8 @@
 ---
 title: LinkSprite Sensor Kit
+parent: "Mezzanine"
+has_children: false
+nav_order: 11
 permalink: /mezzanine/linkspritesensorkit/
 ---
 

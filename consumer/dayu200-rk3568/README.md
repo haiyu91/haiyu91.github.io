@@ -1,5 +1,8 @@
 ---
 title: DAYU200 (HiHope RK3568)
+parent: "Consumer"
+has_children: false
+nav_order: 6
 permalink: /consumer/dayu200-rk3568/
 ---
 

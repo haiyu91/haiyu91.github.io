@@ -1,5 +1,8 @@
 ---
 title: Shiratech NB1
+parent: "Mezzanine"
+has_children: false
+nav_order: 21
 permalink: /mezzanine/shiratech-nb1/
 ---
 

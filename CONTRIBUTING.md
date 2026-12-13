@@ -1,5 +1,6 @@
 ---
 title: Contributing
+nav_order: 11
 permalink: /contributing/
 ---
 

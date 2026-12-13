@@ -1,5 +1,8 @@
 ---
 title: Thor96
+parent: "Consumer"
+has_children: false
+nav_order: 22
 permalink: /consumer/thor96/
 ---
 

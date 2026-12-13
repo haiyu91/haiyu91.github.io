@@ -1,5 +1,9 @@
 ---
 title: HiKey 960
+grand_parent: "Consumer"
+parent: "HiKey"
+has_children: false
+nav_order: 2
 permalink: /consumer/hikey/hikey960/
 ---
 

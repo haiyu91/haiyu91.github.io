@@ -1,5 +1,8 @@
 ---
 title: Ficus
+parent: "Enterprise"
+has_children: false
+nav_order: 4
 permalink: /enterprise/ficus/
 ---
 

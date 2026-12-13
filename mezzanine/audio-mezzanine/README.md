@@ -1,5 +1,8 @@
 ---
 title: Audio Mezzanine
+parent: "Mezzanine"
+has_children: false
+nav_order: 5
 permalink: /mezzanine/audio-mezzanine/
 ---
 

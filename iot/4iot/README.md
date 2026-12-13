@@ -1,5 +1,8 @@
 ---
 title: 4IoT
+parent: "IOT"
+has_children: false
+nav_order: 1
 permalink: /iot/4iot/
 ---
 

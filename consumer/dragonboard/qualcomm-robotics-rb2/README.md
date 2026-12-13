@@ -1,5 +1,9 @@
 ---
 title: Qualcomm Robotics RB2
+grand_parent: "Consumer"
+parent: "DragonBoard"
+has_children: false
+nav_order: 6
 permalink: /consumer/dragonboard/qualcomm-robotics-rb2/
 ---
 

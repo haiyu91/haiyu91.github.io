@@ -1,5 +1,8 @@
 ---
 title: Avenger96
+parent: "Consumer"
+has_children: false
+nav_order: 2
 permalink: /consumer/avenger96/
 ---
 

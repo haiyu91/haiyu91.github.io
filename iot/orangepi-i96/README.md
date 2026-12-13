@@ -1,5 +1,8 @@
 ---
 title: Orange Pi i96
+parent: "IOT"
+has_children: false
+nav_order: 8
 permalink: /iot/orangepi-i96/
 ---
 

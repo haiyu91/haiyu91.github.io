@@ -1,5 +1,8 @@
 ---
 title: Poplar
+parent: "Enterprise"
+has_children: false
+nav_order: 7
 permalink: /enterprise/poplar/
 ---
 

@@ -1,5 +1,8 @@
 ---
 title: Poplar-HopeRun
+parent: "Enterprise"
+has_children: false
+nav_order: 6
 permalink: /enterprise/poplar-hoperun/
 ---
 

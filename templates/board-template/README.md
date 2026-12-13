@@ -1,5 +1,6 @@
 ---
 title: Board Template
+nav_order: 8
 permalink: /templates/board-template/
 ---
 

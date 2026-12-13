@@ -1,5 +1,9 @@
 ---
 title: DragonBoard 410c
+grand_parent: "Consumer"
+parent: "DragonBoard"
+has_children: false
+nav_order: 2
 permalink: /consumer/dragonboard/dragonboard410c/
 ---
 

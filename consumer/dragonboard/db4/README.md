@@ -1,5 +1,9 @@
 ---
 title: DB4
+grand_parent: "Consumer"
+parent: "DragonBoard"
+has_children: false
+nav_order: 1
 permalink: /consumer/dragonboard/db4/
 ---
 

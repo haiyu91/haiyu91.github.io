@@ -1,5 +1,8 @@
 ---
 title: Shield96
+parent: "IOT"
+has_children: false
+nav_order: 9
 permalink: /iot/shield96/
 ---
 

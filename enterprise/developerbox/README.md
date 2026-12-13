@@ -1,5 +1,8 @@
 ---
 title: Developerbox
+parent: "Enterprise"
+has_children: false
+nav_order: 3
 permalink: /enterprise/developerbox/
 ---
 

@@ -1,5 +1,8 @@
 ---
 title: Report a bug
+parent: "Extras"
+nav_order: 3
+has_children: false
 permalink: /extras/report-a-bug/
 ---
 

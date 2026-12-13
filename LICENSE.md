@@ -1,5 +1,6 @@
 ---
 title: License
+nav_order: 12
 permalink: /license/
 ---
 

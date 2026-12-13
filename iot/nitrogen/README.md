@@ -1,5 +1,8 @@
 ---
 title: Nitrogen
+parent: "IOT"
+has_children: false
+nav_order: 7
 permalink: /iot/nitrogen/
 ---
 

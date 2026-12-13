@@ -1,5 +1,8 @@
 ---
 title: Shiratech Bosch Sensors
+parent: "Mezzanine"
+has_children: false
+nav_order: 17
 permalink: /mezzanine/shiratech-bosch-sensors/
 ---
 

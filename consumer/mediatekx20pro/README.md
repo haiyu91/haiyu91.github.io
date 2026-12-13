@@ -1,5 +1,8 @@
 ---
 title: MediaTek X20 Pro
+parent: "Consumer"
+has_children: false
+nav_order: 15
 permalink: /consumer/mediatekx20pro/
 ---
 

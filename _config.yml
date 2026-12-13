@@ -2,13 +2,46 @@ title: My Docs
 description: >-
   仿照 96Boards documentation 结构搭建的文档站框架，
   内容替换为占位示例，可自由填充。
-theme: jekyll-theme-cayman
+remote_theme: just-the-docs/just-the-docs@v0.3.3
 markdown: kramdown
+defaults:
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: default
+  - scope:
+      path: "assets/js"
+    values:
+      layout: null
 # 各平台文档目录（与 96Boards/documentation 一致的组织方式）
 collections_dir: .
+
+# 插件（GitHub Pages 白名单内；本地构建同样需要）
+plugins:
+  - jekyll-remote-theme
+  - jekyll-seo-tag
+
+# 站内搜索（just-the-docs 内置 Lunr.js 搜索）
+search_enabled: true
+search:
+  heading_level: 2
+  previews: 2
+  preview_words_before: 3
+  preview_words_after: 3
+  tokenizer_separator: /[\s/]+/
+  rel_url: true
+  button: false
+
+# 导航栏右上角辅助链接
+aux_links:
+  "GitHub 仓库":
+    - "//github.com/haiyu91/haiyu91.github.io"
+
 exclude:
   - Gemfile
   - Gemfile.lock
   - build-site.sh
   - check-links.sh
   - vendor
+  - README.md

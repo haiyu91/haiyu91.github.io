@@ -1,5 +1,8 @@
 ---
 title: E850-96B
+parent: "Consumer"
+has_children: false
+nav_order: 8
 permalink: /consumer/e850-96b/
 ---
 

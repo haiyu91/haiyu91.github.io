@@ -1,5 +1,8 @@
 ---
 title: B2260
+parent: "Consumer"
+has_children: false
+nav_order: 3
 permalink: /consumer/b2260/
 ---
 

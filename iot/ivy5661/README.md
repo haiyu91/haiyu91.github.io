@@ -1,5 +1,8 @@
 ---
 title: Ivy5661
+parent: "IOT"
+has_children: false
+nav_order: 6
 permalink: /iot/ivy5661/
 ---
 

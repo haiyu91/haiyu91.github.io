@@ -1,5 +1,8 @@
 ---
 title: Hi3861 WLAN SoC
+parent: "IOT"
+has_children: false
+nav_order: 5
 permalink: /iot/hi3861/
 ---
 

@@ -1,5 +1,8 @@
 ---
 title: Tb 96Aiot
+parent: "SOM"
+has_children: false
+nav_order: 3
 permalink: /som/tb-96aiot/
 ---
 

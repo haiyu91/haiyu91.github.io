@@ -1,5 +1,8 @@
 ---
 title: Uranus
+parent: "IOT"
+has_children: false
+nav_order: 11
 permalink: /iot/uranus/
 ---
 

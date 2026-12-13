@@ -1,5 +1,8 @@
 ---
 title: Ethernet Card
+parent: "Mezzanine"
+has_children: false
+nav_order: 9
 permalink: /mezzanine/ethernetcard/
 ---
 

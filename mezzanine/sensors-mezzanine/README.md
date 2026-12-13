@@ -1,5 +1,8 @@
 ---
 title: Sensors Mezzanine
+parent: "Mezzanine"
+has_children: false
+nav_order: 16
 permalink: /mezzanine/sensors-mezzanine/
 ---
 

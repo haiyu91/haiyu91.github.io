@@ -1,5 +1,8 @@
 ---
 title: TB-96AI-3586CE
+parent: "Consumer"
+has_children: false
+nav_order: 20
 permalink: /consumer/tb-96ai-3586ce/
 ---
 
